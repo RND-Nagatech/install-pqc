@@ -1,7 +1,7 @@
 import crypto from "crypto";
 import fs from "fs";
 import path from "path";
-import { init as oqsInit, createMLKEM768 } from "@oqs/liboqs-js";
+import { createMLKEM768 } from "@oqs/liboqs-js";
 import {
   encodePayloadPqc,
   decodePayloadPqc,
@@ -83,7 +83,6 @@ export class NagagoldPqcNode {
 
   async init() {
     if (this._initialized) return;
-    await oqsInit();
     this._kem = await createMLKEM768();
     const store = this._readKeystore();
     if (store) {

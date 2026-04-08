@@ -1,4 +1,4 @@
-import { init as oqsInit, createMLKEM768 } from "@oqs/liboqs-js";
+import { createMLKEM768 } from "@oqs/liboqs-js";
 import {
   encodePayloadPqc,
   decodePayloadPqc,
@@ -74,7 +74,6 @@ export class NagagoldPqcWeb {
 
   async init() {
     if (this._initialized) return;
-    await oqsInit();
     this._kem = await createMLKEM768();
     if (!this._store) {
       throw new Error("Keystore is required for web usage");

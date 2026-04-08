@@ -67,3 +67,4 @@ iv|tag|cipher
 - Library ini tidak memakai signature.
 - Untuk browser, pastikan bundler bisa memuat WASM dari `@oqs/liboqs-js`.
 - `MASTER_KEY` wajib base64 32 bytes (gunakan `openssl rand -base64 32`).
+- Disarankan Node.js >= 22 untuk kompatibilitas `@oqs/liboqs-js`.
