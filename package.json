@@ -1,7 +1,7 @@
 {
   "name": "nagagold-pqc",
   "version": "0.1.0",
-  "description": "Nagagold + PQC (ML-KEM-768) per-field encryption helpers",
+  "description": "PQC (ML-KEM-768) per-field encryption helpers",
   "type": "module",
   "exports": {
     ".": {
